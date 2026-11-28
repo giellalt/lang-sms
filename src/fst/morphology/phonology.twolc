@@ -973,7 +973,7 @@ OnSetC  ẹ: _ (ʹ: |%{ʹØ%}:) [Cns:+ (%{XC%}:)|Cns:+ (ˈ: |:ˈ) Cns:+]  %^VOWR
   ä:a _ (ʹ: |%{ʹØ%}:) [Cns:+ (%{XC%}:)|Cns:+ (ˈ: |:ˈ) Cns:+] %^VOWRaise: (%^Allegro:) (%^PAL:) BetweenPALNoAndMorphRightArrow ;
 !  ä: _ (ʹ: |%{ʹØ%}:) [Cns:+ (%{XC%}:)|Cns:+ (ˈ: |:ˈ) Cns:+] %^VOWRaise: (%^Allegro:) (%^PAL:) BetweenPALNoAndMorphRightArrow ;
   OnSetC _ (%^1VOW:a|%^1VOW:0|ä:0|ä:) ((%{ʹØ%}:) [h|:u]|i|j)  (ʹ: |%{ʹØ%}:) [Cns:+ (%{XC%}:)|Cns:+ (ˈ: |:ˈ) Cns:+] (%^Allegro:) (%^PAL:)  NeutrVowLength %^VOWRaise:  BetweenPALNoAndMorphRightArrow ;
-  OnSetC ä:a _ (%{ʹØ%}:) u  (ʹ: |%{ʹØ%}:) [Cns:+ (%{XC%}:)|Cns:+ (ˈ: |:ˈ) Cns:+] (%^Allegro:) (%^PAL:)  NeutrVowLength %^VOWRaise:  BetweenPALNoAndMorphRightArrow ;
+  OnSetC ä:a _ (%{ʹØ%}:) u  (ʹ: |%{ʹØ%}:) [Cns:+ (%{XC%}:)|Cns:+ (ˈ: |:ˈ) Cns:+] (%^Allegro:) (%^PAL:)  %^VOWRaise:  BetweenPALNoAndMorphRightArrow ;
 !€ rääuh^VOWRaise>u
 !!€ rääuh^VOWRaise>u
 !!€ raauh0>u
@@ -1727,9 +1727,11 @@ OnSetC [i|I] _ ((%{ʹØ%}:) h: |u) (%{ʹØ%}:) [Cns:+ (%{XC%}:)|Cns:+ (ˈ: |:ˈ)
 !!€ maainâst^Pen^VV2V^RmVow>ummu^1VOW{ʹØ}š{XC}^V2VV^K2GG
 !!€ ma0in0st000>um0uu0žž00
 
- OnSetC [o:u|u] _ (ʹ: |%{ʹØ%}:) Cns: Cns:* (%^Pen: [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro:]) %^V2VV: ((%^PALE: |%^PALÄ: |%^PALẸ:) %^PAL: |%^PALNo:) [%^C2CC: | %^K2GG:] ;
+ OnSetC o:u _ (ʹ: |%{ʹØ%}:) Cns: Cns:* Vow: Cns:+ %^Pen: %^V2VV: %^Pen: %^VOWRaise: ;
+ OnSetC u _ (ʹ: |%{ʹØ%}:) Cns: Cns:* Vow: Cns:+ %^Pen: %^V2VV: ;
+!2026-11-28 OnSetC [o:u|u] _ (ʹ: |%{ʹØ%}:) Cns: Cns:* (%^Pen: [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro:]) %^V2VV: ((%^PALE: |%^PALÄ: |%^PALẸ:) %^PAL: |%^PALNo:) [%^C2CC: | %^K2GG:] ;
  OnSetC o:u     _ (i) (ʹ: |%{ʹØ%}:) Cns: Cns:*  %^V2VV:  %^VOWRaise:  ;
- OnSetC u (i)   _ (ʹ: |%{ʹØ%}:) Cns: Cns:*  %^V2VV: BetweenVowHeightAndMorph ;
+ OnSetC u _ (i) (ʹ: |%{ʹØ%}:) Cns: Cns:*  %^V2VV: BetweenVowHeightAndMorph ;
          Cns: u _ (ʹ: |%{ʹØ%}:)  CNoV: Vow: Cns:+ (%{XC%}:)  %^Pen: %^V2VV: [%>| (∑) #: |.#.|(%^PALE: |%^PALÄ: |%^PALẸ:) %^PAL:] ;
 !         Cns: u _ (ʹ: |%{ʹØ%}:)  CNoV: Vow: Cns:+ (%{XC%}:)  %^Pen: %^V2VV: [%>|(%^Hyphen: %- |%^NoHyphen: |%{%-Ø%}:) (∑) #: |.#.|(%^PALE: |%^PALÄ: |%^PALẸ:) %^PAL:] ;
               u _ (ʹ: |%{ʹØ%}:) (i) [Cns:+ (%{XC%}:)|Cns:+ (ˈ: |:ˈ) Cns:+]  Vow: Cns:* %^Pen: %^V2VV: ;
@@ -1792,7 +1794,8 @@ OnSetC [i|I] _ ((%{ʹØ%}:) h: |u) (%{ʹØ%}:) [Cns:+ (%{XC%}:)|Cns:+ (ˈ: |:ˈ)
 !!€ fijnnâs^Pen^YXX2VX
 !!€ fiin0âs00
 
-  Vow: (%^1VOW:) (ʹ: |:ʹ|%{ʹØ%}:) _ j: NeutrVowLengthHeightDiphPalAllegroPAL %^J2I: [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^YXX2YX:] ;
+  Vow: (%^1VOW:) (ʹ: |:ʹ|%{ʹØ%}:) _ j: NeutrVowLengthHeightDiphPalAllegroPAL %^J2I: [ %^CC2C: | %^CC2CAllegro: |%^YXX2YX:] ;
+!2026-11-28  Vow: (%^1VOW:) (ʹ: |:ʹ|%{ʹØ%}:) _ j: NeutrVowLengthHeightDiphPalAllegroPAL %^J2I: [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^YXX2YX:] ;
 
 !€ sââjj^J2I^CC2C
 !!€ sââjj^J2I^CC2C
@@ -2267,10 +2270,12 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 "Even-syllabic verbs I, Palatalization of k:ǩ here"
 !! **@RULENAME@** - used in
  k:ǩ <=>
- Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:) (Cns:) (%{ʹØ%}:)  _ (0: |ˈ:) [k: |%{XC%}: ] NeutrVowLengthHeightDiphTint (%^PAL:) ([(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^CCC2CC: |%^YXX2YX:|%^YXX2VX:]) %^PALK: (%^VC:) RBound ;
- Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:) (Cns:)   _ (0: |ˈ:) [k: |%{XC%}: ] Vow: Cns:* PenNeutrVowLengthHeightDiphTint (%^Pen: %^PAL:) ([(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^CCC2CC: |%^Pen: %^YXX2YX:]) (%^Pen:) %^PALK:  (%^VC:) RBound ;
+ Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:) (Cns:) (%{ʹØ%}:)  _ (0: |ˈ:) [k: |%{XC%}: ] NeutrVowLengthHeightDiphTint (%^Allegro:) (%^PAL:) (%^CC2C: | %^CC2CAllegro: | %^CCC2CC: | %^YXX2YX:| %^YXX2VX:) %^PALK: (%^VC:) RBound ;
+ Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:) (Cns:)   _ (0: |ˈ:) [k: |%{XC%}: ] Vow: Cns:* PenNeutrVowLengthHeightDiphTint (%^Pen: %^PAL: | (%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^CCC2CC: |%^Pen: %^YXX2YX: ) (%^Pen:) %^PALK:  (%^VC:) RBound ;
 
- Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:) [Cns: - k:]   _ (k: |%{XC%}:) [NeutrVowLengthHeightDiphTint |Vow: Cns:* PenNeutrVowLengthHeightDiphTint %^Pen: ] (%^PAL:) ([ %^CC2C: | %^CC2CAllegro: |%^YXX2YX: | %^Pen: %^CC2C: | %^Pen: %^CC2CAllegro: | %^Pen: %^YXX2YX:]) %^PALK: (%^VC:) RBound ;
+ Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:) [Cns: - k:]   _ (k: |%{XC%}:) NeutrVowLengthHeightDiphTint ( %^Allegro:) (%^PAL:) ( %^CC2C: | %^CC2CAllegro: |%^YXX2YX: ) %^PALK: (%^VC:) RBound ;
+ Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:) [Cns: - k:]   _ (k: |%{XC%}:) Vow: Cns:* PenNeutrVowLengthHeightDiphTint ( %^Pen: %^Allegro:) (%^Pen:  %^PAL:) ( %^Pen: %^CC2C: | %^Pen: %^CC2CAllegro: | %^Pen: %^YXX2YX:) %^PALK: (%^VC:) RBound ;
+! Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:) [Cns: - k:]   _ (k: |%{XC%}:) [NeutrVowLengthHeightDiphTint |Vow: Cns:* PenNeutrVowLengthHeightDiphTint %^Pen: ] (%^PAL:) ([ %^CC2C: | %^CC2CAllegro: |%^YXX2YX: | %^Pen: %^CC2C: | %^Pen: %^CC2CAllegro: | %^Pen: %^YXX2YX:]) %^PALK: (%^VC:) RBound ;
 !! hääʹsǩ Perhaps the stem should simply be **häskk**
 !€ hää{ʹØ}sk^PAL^PALK
 !!€ hää{ʹØ}sk^PAL^PALK
@@ -2278,8 +2283,8 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
  Vow: (%^1VOW:) (%{ʹØ%}:) _ NeutrVowLengthHeightDiphTint (%^PAL:)  %^PALK: ;
 !! testnẹ^1VOW{ʹØ}k^PAL^PALK
 
- Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:) (Cns:)   _ (0: |ˈ:) [k: |%{XC%}: ] NeutrVowLengthHeightDiphTint (%^PAL:) ([ %^CC2C: | %^CC2CAllegro: |%^CCC2CC: |%^YXX2YX:])  %^PALK: ;
- Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:) (Cns:)   _ (0: |ˈ:) [k: |%{XC%}: ] Vow: Cns:* PenNeutrVowLengthHeightDiphTint (%^Pen: %^PAL:) ([ %^Pen: %^CC2C: | %^Pen: %^CC2CAllegro: |%^Pen: %^CCC2CC: |%^Pen: %^YXX2YX:]) (%^VC:) %^Pen: %^PALK: ;
+ Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:) (Cns:)   _ (0: |ˈ:) [k: |%{XC%}: ] NeutrVowLengthHeightDiphTint (%^Allegro:) (%^PAL:) ( %^CC2C: | %^CC2CAllegro: |%^CCC2CC: |%^YXX2YX:)  %^PALK: ;
+ Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:) (Cns:)   _ (0: |ˈ:) [k: |%{XC%}: ] Vow: Cns:* PenNeutrVowLengthHeightDiphTint (%^Pen: %^Allegro:) (%^Pen: %^PAL:) ([ %^Pen: %^CC2C: | %^Pen: %^CC2CAllegro: |%^Pen: %^CCC2CC: |%^Pen: %^YXX2YX:]) (%^VC:) %^Pen: %^PALK: ;
 
  Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:) (Cns:) (%{ʹØ%}:)  k: (0: |ˈ:) _ NeutrVowLengthHeightDiphTint (%^PAL:) (%^CC2CCC: |%^CCC2CC:)  %^PALK: ;
  Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:) (Cns:)   k: (0: |ˈ:) _ Vow: Cns:* PenNeutrVowLengthHeightDiphTint (%^Pen: %^PAL:) ( %^Pen: %^CC2CCC: |%^Pen: %^CCC2CC:) (%^VC:) %^Pen: %^PALK: ;
@@ -2287,7 +2292,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 
 
 
- Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:) (Cns:)   _ (0: |ˈ:) [k: |%{XC%}:] Vow: Cns:+ PenNeutrVowLengthHeightDiphTint (%^Pen: %^PAL:) ( [ %^Pen: %^CC2C: | %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX:]) (%^Pen:) %^PALK: (%^VC:) RBound ;
+ Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:) (Cns:)   _ (0: |ˈ:) [k: |%{XC%}:] Vow: Cns:+ PenNeutrVowLengthHeightDiphTint (%^Pen: %^Allegro:) (%^Pen: %^PAL:) ( [ %^Pen: %^CC2C: | %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX:]) (%^Pen:) %^PALK: (%^VC:) RBound ;
 
 !! cieʹǩǩes+N+Sg+Ill: **trick, type of ear mark/tikki, pykälä**
 !€ ceä{ʹØ}kˈkes^Pen^PALẸ^Pen^PAL^Pen^CCC2CC^Pen^PALK
@@ -2409,8 +2414,8 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 !€ s ä ä {ʹØ}:ʹ m m:0 ^PAL:0 ^CC2C:0
 !!€ sää{ʹØ}mm^PAL^CC2C
 !!€ sääʹm000
-         Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) h: (ʹ: |%{ʹØ%}:)      m: (ˈ:) _ NeutrVowLengthHeightDiphPalAllegroPAL [[(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro:] |%^CCC2C: |%^YXX2YX:] ;
-         m: (ˈ:) _ Vow: (%^1VOW:) Cns:+ (%{XC%}:) PenNeutrVowLengthHeightDiphPalAllegroPAL [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^K2GG: |%^Pen: %^CCC2C: |%^Pen: %^YXX2YX:] ;
+         Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) h: (ʹ: |%{ʹØ%}:)  m: (ˈ:) _ NeutrVowLengthHeightDiphPalAllegroPAL [ %^CC2C: | %^CC2CAllegro: |%^CCC2C: |%^YXX2YX:] ;
+         m: (ˈ:) _ Vow: (%^1VOW:) Cns:+ (%{XC%}:) PenNeutrVowLengthHeightDiphPalAllegroPAL [ %^Pen: %^CC2C: | %^Pen: %^CC2CAllegro: |%^Pen: %^K2GG: |%^Pen: %^CCC2C: |%^Pen: %^YXX2YX:] ;
 !Not needed here
 !! kåʹmrded+V+Ind+Prs+Sg3 **bow**
 !€ k å å ʹ m m e:a r d ^PenVow2a:0
@@ -2423,7 +2428,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 
 "Even syllabic verbs I, cg for b"
 !! **@RULENAME@** - used
- b:0 <=> Vow: (%^1VOW:)  [i (ʹ: |%{ʹØ%}:)|(ʹ: |%{ʹØ%}:) Cns: ] b _   NeutrVowLengthHeightDiphPalAllegroPAL [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^YXX2YX:] ;
+ b:0 <=> Vow: (%^1VOW:)  [i (ʹ: |%{ʹØ%}:)|(ʹ: |%{ʹØ%}:) Cns: ] b _   NeutrVowLengthHeightDiphPalAllegroPAL [ %^CC2C: | %^CC2CAllegro: |%^YXX2YX:] ;
   Vow: (:ˈ) %{ʹØ%}: b ˈ: _ NeutrVowLengthHeightDiphPalAllegroPAL [%^CC2CAllegro: | %^CCC2CAllegro: | %^CCC2C: ] ;
 !  Vow: (:ˈ) %{ʹØ%}: b ˈ: _  NoCnsDummy %^CC2CAllegro: ;
 !! neiʹbb+N+Sg+Gen: **knife/veitsi**
@@ -2438,8 +2443,8 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 !€ ä ^1VOW:ä {ʹØ}:ʹ r b b:0 ^V2VV:0 ^PAL:0 ^YXX2YX:0
 !!€ ä^1VOW{ʹØ}rbb^V2VV^PAL^YXX2YX
 !!€ ääʹrb0000
-   Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:)       (Cns:)      b: (ˈ:) _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL  [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^CCC2C: |%^Pen: %^YXX2YX:] ;
- Vow: (%^1VOW:)  (i (ʹ: |%{ʹØ%}:)|%{ˈ1%}: |(ʹ: |%{ʹØ%}:) Cns: ) b _ Vow: Cns:*   PenNeutrVowLengthHeightDiphPalAllegroPAL [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX:] ;
+   Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:)       (Cns:)      b: (ˈ:) _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL  [ %^Pen: %^CC2C: | %^Pen: %^CC2CAllegro: |%^Pen: %^CCC2C: |%^Pen: %^YXX2YX:] ;
+ Vow: (%^1VOW:)  (i (ʹ: |%{ʹØ%}:)|%{ˈ1%}: |(ʹ: |%{ʹØ%}:) Cns: ) b _ Vow: Cns:*   PenNeutrVowLengthHeightDiphPalAllegroPAL [ %^Pen: %^CC2C: | %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX:] ;
 !! joorbâs+A+Sg+Nom
 !€ j o ^1VOW:o r b b â s ^Pen:0 ^V2VV:0 ^Pen:0 ^YXX2YX:0
 !!€ jo^1VOWrbbâs^Pen^V2VV^Pen^YXX2YX
@@ -2451,12 +2456,12 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 
 "Even syllabic verbs I, second consonant loss p:0"
 !! **@RULENAME@** - used in
- p:0 <=> Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (Cns:) p: _ NeutrVowLengthHeightDiphPalAllegroPAL [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^YXX2YX:] ;
+ p:0 <=> Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (Cns:) p: _ NeutrVowLengthHeightDiphPalAllegroPAL [ %^CC2C: | %^CC2CAllegro: |%^YXX2YX:] ;
 !! ǩiâpp+N+Pl+Nom
 !€ ǩ i â {ʹØ}:0 p:v p:0 ^CC2C:0
 !!€ ǩiâ{ʹØ}pp^CC2C
 !!€ ǩiâ0v00
-          Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:)       (Cns:)      p: (ˈ:) _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL  [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^CCC2C: |%^Pen: %^YXX2YX:] ;
+          Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:)       (Cns:)      p: (ˈ:) _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL  [ %^Pen: %^CC2C: | %^Pen: %^CC2CAllegro: |%^Pen: %^CCC2C: |%^Pen: %^YXX2YX:] ;
 !! vuäʹpsted+V+Inf
 !€ v u ä ʹ p p:0 e:0 s t ^Pen:0 ^CC2CAllegro:0 ^RmVow:0  > e d
 !!€ vuä0ʹppest^Pen^CC2CAllegro^RmVow>ed
@@ -2476,7 +2481,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 "Even syllabic verbs I, cg v:0"
 !! **@RULENAME@** - used with  +Imp+Sg2, +Ind+Prs+ConNeg, teevvad > teev
  v:0 <=>
-  v _    NeutrVowLengthHeightDiphPalAllegroPAL [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^YXX2YX:] ;
+  v _    NeutrVowLengthHeightDiphPalAllegroPAL [ %^CC2C: | %^CC2CAllegro: |%^YXX2YX:] ;
 !!peiʹvv+N+Sg+Gen+Indef
 !€ p e ^1VOW:e i {ʹØ}:ʹ v v:0 ^V2VV:0 ^PAL:0 ^CC2C:0
 !!€ pẹ^1VOWi{ʹØ}vv^V2VV^PAL^CC2C
@@ -2508,7 +2513,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 !! **@RULENAME@** - used in
 
  f:0 <=>
-      f: _    NeutrVowLengthHeightDiphPalAllegroPAL [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^YXX2YX:] ;
+      f: _    NeutrVowLengthHeightDiphPalAllegroPAL [ %^CC2C: | %^CC2CAllegro: |%^YXX2YX:] ;
 !! kaaʹff+N+Sg+Gen **coffee**
 !€ kaa{ʹØ}ff^PAL^CC2C
 !!€ kaa{ʹØ}ff^PAL^CC2C
@@ -2518,7 +2523,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 "Even syllabic verbs I, cg n:0"
 !! **@RULENAME@** - used with  +Imp+Sg2, +Ind+Prs+ConNeg, jiõnn:jiõn
  n:0 <=>
-      n: (ˈ:)  _  (j|%{ʼØ%}: i:)  NeutrVowLengthHeightDiphPalAllegroPAL [(%^Allegro:) (%^PAL:) %^CC2C: |(%^PALE: %^PAL:) %^CCC2C: |(%^Allegro:) ((%^PALE: |%^PALẸ: ) %^PAL: ) %^CC2CAllegro: |%^CCC2CAllegro: |%^YXX2YX: |%^YXX2VX: ] ;
+      n: (ˈ:)  _  (j|%{ʼØ%}: i:)  NeutrVowLengthHeightDiphPalAllegroPAL [ %^CC2C: | %^CCC2C: |%^CC2CAllegro: |%^CCC2CAllegro: |%^YXX2YX: |%^YXX2VX: ] ;
 !!päʹrnn
 !! vueʹn+N+Sg+Nom: **mother-in-law/anoppi**
 !€ vuâ{ʹØ}nˈn^PALE^PAL^CCC2C
@@ -2536,8 +2541,8 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 !€ õõʹnn{ʹØ}i^Pen^CC2C
 !!€ õõʹnn{ʹØ}i^Pen^CC2C
 !!€ õõʹn00i0
-         Vow: (%^1VOW:)  (ʹ: |%{ʹØ%}:) h: (ʹ: |%{ʹØ%}:) n: _ (j) NeutrVowLengthHeightDiphPalAllegroPAL [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^YXX2YX:] ;
-      n: (ˈ: ) _ (j) Vow: Cns:*  PenNeutrVowLengthHeightDiphPalAllegroPAL [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CCC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX: |%^Pen: %^YXX2VX:] ;
+         Vow: (%^1VOW:)  (ʹ: |%{ʹØ%}:) h: (ʹ: |%{ʹØ%}:) n: _ (j) NeutrVowLengthHeightDiphPalAllegroPAL [ %^CC2C: | %^CC2CAllegro: |%^YXX2YX:] ;
+      n: (ˈ: ) _ (j) Vow: Cns:*  PenNeutrVowLengthHeightDiphPalAllegroPAL [ %^Pen: %^CC2C: | %^Pen: %^CCC2C: | %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX: |%^Pen: %^YXX2VX:] ;
 !! huânas+N+Sg+Nom: ****
 !€ huânˈnas ^Pen:0 ^CCC2C
 !!€ huânˈnas^Pen^CCC2C
@@ -2546,7 +2551,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 "Even syllabic nouns I, with extra lengthening of vowel ij>ii/uv>uu and dd>d"
 !! **@RULENAME@** - used with  +N+Sg+Nom > +N+Sg+Gen, sijdd > siid
 
- d:0 <=> d _ NeutrVowLengthHeightDiphPalAllegroPAL [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^YXX2YX:] ;
+ d:0 <=> d _ NeutrVowLengthHeightDiphPalAllegroPAL [ %^CC2C: | %^CC2CAllegro: |%^YXX2YX:] ;
 !€ ä^1VOWldd^V2VV^YXX2YX
 !!€ ä^1VOWldd^V2VV^YXX2YX
 !!€ ääld000
@@ -2572,7 +2577,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 ! njeiddad > njeeid
 ! 2012-06-12 v:u allows for uʹvdded
 !! - idd:id, +Imp+Sg2, +Ind+Prs+ConNeg double consonants following vowel and "i" at coda that become single consonants in gradation
-         d _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m]  PenNeutrVowLengthHeightDiphPalAllegroPAL [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX: |%^Pen: %^YXX2VX:] ;
+         d _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m]  PenNeutrVowLengthHeightDiphPalAllegroPAL [ %^Pen: %^CC2C: | %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX: |%^Pen: %^YXX2VX:] ;
 !! uudâs+N+Sg+Nom: **creature/luomus**
 !€ uvddâs ^Pen:0 ^YXX2VX
 !!€ uvddâs^Pen^YXX2VX
@@ -2586,58 +2591,63 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 !! **@RULENAME@** - used with  pääʹʒʒelm+N+Sg+Ill: päʹʒlma
  ʒ:0 <=>
       u: (ʹ: |%{ʹØ%}:) v:u (%{ʹØ%}:) ʒ _  NeutrVowLengthHeightDiphPalAllegroPAL %^YXX2VX: ;
-      [Vow - u] (%^1VOW:) (0:) (i|u) (%{ʹØ%}:) ʒ _  NeutrVowLengthHeightDiphPalAllegroPAL [%^YXX2YX: |[(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro:]] ;
+      [Vow - u] (%^1VOW:) (0:) (i|u) (%{ʹØ%}:) ʒ _  NeutrVowLengthHeightDiphPalAllegroPAL [%^YXX2YX: | %^CC2C: | %^CC2CAllegro: ] ;
 !! sauʒʒ+N+Pl+Nom **sheep/lammas**
 !€ sa^1VOWu{ʹØ}ʒʒ^V2VV^YXX2YX
 !!€ sa^1VOWu{ʹØ}ʒʒ^V2VV^YXX2YX
 !!€ saau0ʒ000
 
-        Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) ʒ _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m]  PenNeutrVowLengthHeightDiphPalAllegroPAL  [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX:] ;
+        Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) ʒ _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m]  PenNeutrVowLengthHeightDiphPalAllegroPAL  [ %^Pen: %^CC2C: | %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX:] ;
       [v: | j:] (%{ʹØ%}:) ʒ _  NeutrVowLengthHeightDiphPalAllegroPAL  [%^YXX2VX:] ;
 
 
 "ǯ:0"
 !! **@RULENAME@** - used in
  ǯ:0 <=>
-      Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |:ʹ|%{ʹØ%}:) [ v: (%{ʹØ%}:)|Cns:] ǯ _  NeutrVowLengthHeightDiphPalAllegroPAL [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |(%^PAL:) %^YXX2YX: |(%^PAL:)  %^YXX2VX: ] ;
-      Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |:ʹ|%{ʹØ%}:) ǯ _  NeutrVowLengthHeightDiphPalAllegroPAL [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |(%^PAL:) %^YXX2YX: ] ;
+      Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |:ʹ|%{ʹØ%}:) [ v: (%{ʹØ%}:)|Cns:] ǯ _  NeutrVowLengthHeightDiphPalAllegroPAL [ %^CC2C: | %^CC2CAllegro: | %^YXX2YX: | %^YXX2VX: ] ;
+      Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |:ʹ|%{ʹØ%}:) ǯ _  NeutrVowLengthHeightDiphPalAllegroPAL [ %^CC2C: | %^CC2CAllegro: | %^YXX2YX: ] ;
 !! kuʹvǯǯ+N+Sg+Gen
 !€ ku^1VOW{ʹØ}v{ʹØ}ǯǯ^PAL^YXX2VX
 !!€ ku^1VOW{ʹØ}v{ʹØ}ǯǯ^PAL^YXX2VX
 !!€ ku00uʹǯ000
-        Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (Cns:) ǯ _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL  [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: | (%^Pen: %^PAL:) %^Pen: %^YXX2YX: |(%^Pen: %^PAL:) %^Pen: %^YXX2VX:] ;
+        Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (Cns:) ǯ _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL  [ %^Pen: %^CC2C: | %^Pen: %^CC2CAllegro: | %^Pen: %^YXX2YX: | %^Pen: %^YXX2VX:] ;
 
 
 "č:0"
 !! **@RULENAME@** - used in
  č:0 <=>
-        Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) Cns: č _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL  [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX:] ;
+        Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) Cns: č _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL  [ %^Pen: %^CC2C: | %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX:] ;
 
-       Vow: (%^1VOW:) [ (ʹ: |%{ʹØ%}:)  Cns: |(ʹ: |%{ʹØ%}:) [h: |j:] (ʹ: |%{ʹØ%}:) | [u|i] (ʹ: |%{ʹØ%}:) ] č: _ [NeutrVowLengthHeightDiphPalAllegroPAL | Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen:] [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^YXX2YX: |%^YXX2VX:] ;
+       Vow: (%^1VOW:) [ (ʹ: |%{ʹØ%}:)  Cns: |(ʹ: |%{ʹØ%}:) [h: |j:] (ʹ: |%{ʹØ%}:) | [u|i] (ʹ: |%{ʹØ%}:) ] č: _ NeutrVowLengthHeightDiphPalAllegroPAL  [ %^CC2C: | %^CC2CAllegro: |%^YXX2YX: |%^YXX2VX:] ;
+       Vow: (%^1VOW:) [ (ʹ: |%{ʹØ%}:)  Cns: |(ʹ: |%{ʹØ%}:) [h: |j:] (ʹ: |%{ʹØ%}:) | [u|i] (ʹ: |%{ʹØ%}:) ] č: _  Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: [ %^CC2C: | %^CC2CAllegro: |%^YXX2YX: |%^YXX2VX:] ;
+!2026-11-28       Vow: (%^1VOW:) [ (ʹ: |%{ʹØ%}:)  Cns: |(ʹ: |%{ʹØ%}:) [h: |j:] (ʹ: |%{ʹØ%}:) | [u|i] (ʹ: |%{ʹØ%}:) ] č: _ [NeutrVowLengthHeightDiphPalAllegroPAL | Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen:] [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^YXX2YX: |%^YXX2VX:] ;
        Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) č:  _ NeutrVowLengthHeightDiphPalAllegroPAL [%^YXX2VX: | %^KK2GAllegro: ] ;
-    Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) č _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: (%^Allegro:) (%^PAL:) %^CC2CAllegro: ;
+    Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) č _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: %^CC2CAllegro: ;
 
-    Vow: (%^1VOW:) ( [u|i] (ʹ: |%{ʹØ%}:) ) č: _ [NeutrVowLengthHeightDiphPalAllegroPAL | Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen:] (%^Allegro:) (%^PAL:) %^CC2CAllegro: ;
+    Vow: (%^1VOW:) ( [u|i] (ʹ: |%{ʹØ%}:) ) č: _ NeutrVowLengthHeightDiphPalAllegroPAL  %^CC2CAllegro: ;
+    Vow: (%^1VOW:) ( [u|i] (ʹ: |%{ʹØ%}:) ) č: _  Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: %^CC2CAllegro: ;
 
 
 "c:0"
 !! **@RULENAME@** - used in
  c:0 <=>
-        (ʹ: |%{ʹØ%}:) Cns: c _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL  [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX: |%^Pen: %^YXX2VX:] ;
+        (ʹ: |%{ʹØ%}:) Cns: c _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL  [ %^Pen: %^CC2C: | %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX: |%^Pen: %^YXX2VX:] ;
 !!
 !€ kä^1VOW{ʹØ}h{ʹØ}cces ^Pen:0 ^V2VV ^Pen:0 ^PAL ^Pen:0 ^YXX2VX
 !!€ kä^1VOW{ʹØ}h{ʹØ}cces^Pen^V2VV^Pen^PAL^Pen^YXX2VX
 !!€ kää0uʹc0es000000
-       Vow: (%^1VOW:) [ (ʹ: |%{ʹØ%}:)  Cns: | (ʹ: |%{ʹØ%}:) [h: |j:] (ʹ: |%{ʹØ%}:) | [u|i] (ʹ: |%{ʹØ%}:) ] c: _ [NeutrVowLengthHeightDiphPalAllegroPAL|Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen:] [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^YXX2YX: |%^YXX2VX:] ;
-       Vow: (%^1VOW:) (%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) c:  _ [NeutrVowLengthHeightDiphPalAllegroPAL %^KK2GAllegro: |Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro:] ] ;
+       Vow: (%^1VOW:) [ (ʹ: |%{ʹØ%}:)  Cns: | (ʹ: |%{ʹØ%}:) [h: |j:] (ʹ: |%{ʹØ%}:) | [u|i] (ʹ: |%{ʹØ%}:) ] c: _ NeutrVowLengthHeightDiphPalAllegroPAL [ %^CC2C: | %^CC2CAllegro: |%^YXX2YX: |%^YXX2VX:] ;
+       Vow: (%^1VOW:) [ (ʹ: |%{ʹØ%}:)  Cns: | (ʹ: |%{ʹØ%}:) [h: |j:] (ʹ: |%{ʹØ%}:) | [u|i] (ʹ: |%{ʹØ%}:) ] c: _ Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: [ %^CC2C: | %^CC2CAllegro: |%^YXX2YX: |%^YXX2VX:] ;
+       Vow: (%^1VOW:) (%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) c:  _ NeutrVowLengthHeightDiphPalAllegroPAL [%^KK2GAllegro: | %^CC2C: | %^CC2CAllegro: ] ;
+       Vow: (%^1VOW:) (%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) c:  _ Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL  %^Pen: [  %^CC2C: | %^CC2CAllegro: ] ;
 
 "ž:0"
 !! **@RULENAME@** - used in
  ž:0 <=>
-      Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (Cns:) ž _  NeutrVowLengthHeightDiphPalAllegroPAL [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^YXX2YX:] ;
-         (ʹ: |%{ʹØ%}:) Cns: ž _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL  [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX:] ;
+      Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (Cns:) ž _  NeutrVowLengthHeightDiphPalAllegroPAL [ %^CC2C: | %^CC2CAllegro: |%^YXX2YX:] ;
+         (ʹ: |%{ʹØ%}:) Cns: ž _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL  %^Pen: [ %^CC2C: | %^CC2CAllegro: | %^YXX2YX:] ;
 
-      Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (Cns:) ž _ Vow: Cns:+  PenNeutrVowLengthHeightDiphPalAllegroPAL [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX:] ;
+      Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (Cns:) ž _ Vow: Cns:+  PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: [%^CC2C: | %^CC2CAllegro: | %^YXX2YX:] ;
 !! väžsted+V+Inf
 !€ vääžžast ^Pen:0  ^VV2V:0  ^Pen:0 ^CC2CAllegro ^RmVow:0 > e d
 !!€ vääžžast^Pen^VV2V^Pen^CC2CAllegro^RmVow>ed
@@ -2646,13 +2656,13 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 "z:0"
 !! **@RULENAME@** - used in
  z:0 <=>
-      Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (Cns:) z _  NeutrVowLengthHeightDiphPalAllegroPAL [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^YXX2YX:] ;
-        (ʹ: |%{ʹØ%}:) Cns: z _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL  [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX:] ;
+      Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (Cns:) z _  NeutrVowLengthHeightDiphPalAllegroPAL [ %^CC2C: | %^CC2CAllegro: |%^YXX2YX:] ;
+        (ʹ: |%{ʹØ%}:) Cns: z _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: [ %^CC2C: | %^CC2CAllegro: | %^YXX2YX:] ;
       Vow: _ PenBetweenStemAndVowelLoss (%^PenVow2a:) %^RmCns: ;
 !€ ǩeâsttez ^Pen:0 Vow2a^RmCns
 !!€ ǩeâsttez^PenVow2a^RmCns
 !!€ ǩeâstta000
-        (ʹ: |%{ʹØ%}:) (Cns:) z _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL  [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX:] ;
+        (ʹ: |%{ʹØ%}:) (Cns:) z _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL  %^Pen: [ %^CC2C: | %^CC2CAllegro: | %^YXX2YX:] ;
 !! juzrdâd+V+Inf:
 !€ juuzzârd ^Pen:0  ^VV2V:0  ^Pen:0 ^CC2C ^RmVow:0 
 !!€ juuzzârd^Pen^VV2V^Pen^CC2C^RmVow
@@ -2661,10 +2671,10 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 "Even syllabic verbs I, cg for đ"
 !! **@RULENAME@** - used with  ǩiđđ:ǩiiđ
  đ:0 <=>
- Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) đ: _    NeutrVowLengthHeightDiphPalAllegroPAL [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro:] ;
+ Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) đ: _    NeutrVowLengthHeightDiphPalAllegroPAL [ %^CC2C: | %^CC2CAllegro:] ;
 !!€ ǩi^1VOW{ʹØ}đđ^V2VV^CC2C
 !!€ ǩii0đ000
-          đ: (ˈ:) _ Vow: Cns:*  PenNeutrVowLengthHeightDiphPalAllegroPAL [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: | %^Pen: %^CCC2C: |%^Pen: %^YXX2YX:] ;
+          đ: (ˈ:) _ Vow: Cns:*  PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: [ %^CC2C: | %^CC2CAllegro: | %^CCC2C: | %^YXX2YX:] ;
 !€ o^1VOWđđâs ^Pen:0 ^V2VV ^Pen:0 ^CC2C
 !!€ o^1VOWđđâs^Pen^V2VV^Pen^CC2C
 !!€ oođ0âs0000
@@ -2672,7 +2682,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 "Even syllabic verbs I, cg for r"
 !! **@RULENAME@** - used with  võrr:võõr
  r:0 <=>
- Vow: (%^1VOW:) (i|u) (ʹ: |%{ʹØ%}:) (Cns:)  r: (ˈ:) _    NeutrVowLengthHeightDiphPalAllegroPAL [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^CCC2C: |%^YXX2YX: |%^YXX2VX:] ;
+ Vow: (%^1VOW:) (i|u) (ʹ: |%{ʹØ%}:) (Cns:)  r: (ˈ:) _    NeutrVowLengthHeightDiphPalAllegroPAL [ %^CC2C: | %^CC2CAllegro: |%^CCC2C: |%^YXX2YX: |%^YXX2VX:] ;
 !€ võ^1VOW{ʹØ}rr^V2VV^CC2C
 !!€ võ^1VOW{ʹØ}rr^V2VV^CC2C
 !!€ võõ0r000
@@ -2682,7 +2692,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 !€ jä^1VOWu{ʹØ}rr^V2VV^PAL^CC2C
 !!€ jä^1VOWu{ʹØ}rr^V2VV^PAL^CC2C
 !!€ jääuʹr0000
- Vow: (%^1VOW:) (i|u) (ʹ: |%{ʹØ%}:) (Cns:) r: (ˈ:) _  Vow: Cns:+  PenNeutrVowLengthHeightDiphPalAllegroPAL [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^CCC2C: |%^Pen: %^YXX2YX: |%^Pen: %^YXX2VX:] ;
+ Vow: (%^1VOW:) (i|u) (ʹ: |%{ʹØ%}:) (Cns:) r: (ˈ:) _  Vow: Cns:+  PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: [ %^CC2C: | %^CC2CAllegro: | %^CCC2C: | %^YXX2YX: | %^YXX2VX:] ;
 !! čårsted+V+Inf: **descriminate/syrjiä**
 !€ čåårrast ^Pen:0  ^VV2V:0  ^Pen:0 ^CC2C ^RmVow:0  > e d
 !!€ čåårrast^Pen^VV2V^Pen^CC2C^RmVow>ed
@@ -2696,7 +2706,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 "Even syllabic verbs I, cg for l"
 !! **@RULENAME@** - used with  vuʹvll+N+Sg+Gen: vuuʹl
  l:0 <=>
- Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (Cns:) l: (ˈ:) _ (j|%{ʼØ%}: i:)   NeutrVowLengthHeightDiphPalAllegroPAL [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^CCC2C: |%^YXX2YX: |%^YXX2VX:] ;
+ Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (Cns:) l: (ˈ:) _ (j|%{ʼØ%}: i:)   NeutrVowLengthHeightDiphPalAllegroPAL [ %^CC2C: | %^CC2CAllegro: |%^CCC2C: |%^YXX2YX: |%^YXX2VX:] ;
 ! Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (Cns:) l: (ˈ:) _ (j)   NeutrVowLengthHeightDiphPalAllegroPAL [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^CCC2C: |%^YXX2YX: |%^YXX2VX:] ;
 !! deriving
 !€ to^1VOW{ʹØ}ll^V2VV^CC2C
@@ -2710,7 +2720,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 !!€ alttõõll{ʼØ}i^CC2C
 !!€ alttõõl00i0
 
- Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (Cns:) l: (ˈ:) _ (j) (%{ʼØ%}:) Vow: [Cns:*|n j|l m|s ǩ: |s m|s t|š ǩ: |š m]  PenNeutrVowLengthHeightDiphPalAllegroPAL [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^CCC2C: |%^Pen: %^YXX2YX: |%^Pen: %^YXX2VX:] ;
+ Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (Cns:) l: (ˈ:) _ (j) (%{ʼØ%}:) Vow: [Cns:*|n j|l m|s ǩ: |s m|s t|š ǩ: |š m]  PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: [ %^CC2C: | %^CC2CAllegro: | %^CCC2C: | %^YXX2YX: | %^YXX2VX:] ;
 ! Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (Cns:) l: (ˈ:) _ (j)   PenNeutrVowLengthHeightDiphPalAllegroPAL [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^CCC2C: |%^Pen: %^YXX2YX: |%^Pen: %^YXX2VX:] ;
 !! pääʹljes+N+Sg+Nom: **path/polku**
 !€ pä^1VOW{ʹØ}lgges ^Pen:0 ^V2VV ^Pen:0 ^PAL:0 ^Pen:0 ^YXX2YX:0 ^Pen:0 ^PALK:0
@@ -2721,7 +2731,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 !!€ taallâst^Pen^VV2V^Pen^CC2C^RmVow>ed
 !!€ ta0l00st00000>ed
 
-   u: (ʹ: |%{ʹØ%}:) v:u (%{ʹØ%}:) l: _  %^V2VV: ((%^PALE: |%^PALÄ: |%^PALẸ:) %^PAL: |%^PALNo:) [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^CCC2C: |%^YXX2YX: |%^YXX2VX:] ;
+   u: (ʹ: |%{ʹØ%}:) v:u (%{ʹØ%}:) l: _  %^V2VV: (%^PALE: |%^PALÄ: |%^PALẸ:) (%^Allegro:) (%^PAL: |%^PALNo:) [ %^CC2C: | %^CC2CAllegro: |%^CCC2C: |%^YXX2YX: |%^YXX2VX:] ;
 !!  vuʹvll+N+Sg+Gen:
 !€ vu^1VOW{ʹØ}v{ʹØ}ll^PAL^YXX2VX
 !!€ vu^1VOW{ʹØ}v{ʹØ}ll^PAL^YXX2VX
@@ -2736,7 +2746,8 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 "j:0 "
 !! **@RULENAME@** - used in
  j:0 <=>
-     j: (ˈ:) _ [ NeutrVowLengthHeightDiphPalAllegroPAL (%^J2I:) | Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: ] [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: | %^CCC2C: |%^YXX2YX: |%^YXX2VX:] ;
+     j: (ˈ:) _  NeutrVowLengthHeightDiphPalAllegroPAL (%^J2I:)  [ %^CC2C: | %^CC2CAllegro: | %^CCC2C: |%^YXX2YX: | %^YXX2VX:] ;
+     j: (ˈ:) _  Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen:  [ %^CC2C: | %^CC2CAllegro: | %^CCC2C: |%^YXX2YX: |%^YXX2VX:] ;
 
 !! ǩeʹrjj+N+Pl+Nom: **book/kirja**
 !€ ǩẹ^1VOW{ʹØ}rjj^V2VV^PAL^YXX2YX
@@ -2759,9 +2770,9 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 
 "Even syllabic verbs I, cg for g"
 !! **@RULENAME@** - used in
- g:0 <=>  Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (Cns:+) g: (ˈ:) _ (0:ʼ) Vow: (Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m) PenNeutrVowLengthHeightDiphPalAllegroPAL [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^CCC2CAllegro: |%^Pen: %^YXX2YX:] ;
+ g:0 <=>  Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (Cns:+) g: (ˈ:) _ (0:ʼ) Vow: (Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m) PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: [ %^CC2C: | %^CC2CAllegro: | %^CCC2CAllegro: | %^YXX2YX:] ;
 !  Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (Cns:+) g: (ˈ:) _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^CCC2CAllegro: |%^Pen: %^YXX2YX:] ;
-  Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) ŋ g  _ Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^CCC2CAllegro: |%^Pen: %^YXX2YX:] ;
+  Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) ŋ g  _ Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: [ %^CC2C: | %^CC2CAllegro: | %^CCC2CAllegro: | %^YXX2YX:] ;
 !! cõõggâlm+N+Sg+Ill
 !€ cõõggâlm ^Pen:0  ^VV2V:0  ^Pen:0 ^CC2C ^RmVow:0 >a
 !!€ cõõggâlm^Pen^VV2V^Pen^CC2CAllegro^RmVow>a
@@ -2771,7 +2782,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 !!€ ǩeâlggal^Pen^YXX2YX
 !!€ ǩeâlǥ0al00
 
-          Vow: (%^1VOW:)  [i (%{ʹØ%}:)|u (%{ʹØ%}:) |(%{ʹØ%}:)  (ŋ|r|l|d:)] g: (ˈ:) _    NeutrVowLengthHeightDiphPalAllegroPAL [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^CCC2CAllegro: |%^YXX2YX:] ;
+          Vow: (%^1VOW:)  [i (%{ʹØ%}:)|u (%{ʹØ%}:) |(%{ʹØ%}:)  (ŋ|r|l|d:)] g: (ˈ:) _    NeutrVowLengthHeightDiphPalAllegroPAL [ %^CC2C: | %^CC2CAllegro: |%^CCC2CAllegro: |%^YXX2YX:] ;
 !! äiʹǧǧ+N+Sg+Gen: **time/aika**
 !€ ä^1VOWi{ʹØ}gg^V2VV^PAL^YXX2YX^PALK
 !!€ ä^1VOWi{ʹØ}gg^V2VV^PAL^YXX2YX^PALK
@@ -2789,7 +2800,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 
 "Allegro loss ǧ"
 !! **@RULENAME@** - used in
-ǧ:0 <=> Vow: (%{ˈ1%}: |0:) (%{ʹØ%}: |ʹ) ǧ _ Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^CCC2CAllegro: |%^Pen: %^YXX2YX:] ;
+ǧ:0 <=> Vow: (%{ˈ1%}: |0:) (%{ʹØ%}: |ʹ) ǧ _ Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: [ %^CC2C: | %^CC2CAllegro: | %^CCC2CAllegro: | %^YXX2YX:] ;
 !€ lååʹǧǧest ^Pen:0  ^VV2V:0  ^Pen:0 ^CC2CAllegro ^RmVow:0 
 !!€ lååʹǧǧest^Pen^VV2V^Pen^CC2CAllegro^RmVow>ed
 !!€ lå0ʹǧ00st00000>ed
@@ -2898,17 +2909,17 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 "š:0"
 !! **@RULENAME@** - used in Allegro
  š:0 <=>
-      Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) Cns: š _  NeutrVowLengthHeightDiphPalAllegroPAL [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^YXX2YX:] ;
-         (ʹ: |%{ʹØ%}:) Cns: š _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL  [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX:] ;
+      Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) Cns: š _  NeutrVowLengthHeightDiphPalAllegroPAL [ %^CC2C: | %^CC2CAllegro: |%^YXX2YX:] ;
+         (ʹ: |%{ʹØ%}:) Cns: š _ Vow: [Cns:+|n j|l m|s ǩ: |s m|s t|š ǩ: |š m] PenNeutrVowLengthHeightDiphPalAllegroPAL  %^Pen: [ %^CC2C: | %^CC2CAllegro: | %^YXX2YX:] ;
 
-      Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) Cns: š _ Vow: Cns:+  PenNeutrVowLengthHeightDiphPalAllegroPAL [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX:] ;
+      Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) Cns: š _ Vow: Cns:+  PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: [ %^CC2C: | %^CC2CAllegro: | %^YXX2YX:] ;
 
 !! šapšš+N+Sg+Gen **white fish/siika**
 !€ ša^1VOW{ʹØ}pšš^V2VV^YXX2YX
 !!€ ša^1VOW{ʹØ}pšš^V2VV^YXX2YX
 !!€ šaa0pš000
-       Vow: (%^1VOW: | %{ˈ1%}: |0:) [ (ʹ: |%{ʹØ%}:)  (Cns:) |(ʹ: |%{ʹØ%}:) [h: |j:] (ʹ: |%{ʹØ%}:) | [u|i] (ʹ: |%{ʹØ%}:) ] š: (ˈ:) _ NeutrVowLengthHeightDiphPalAllegroPAL (%^Allegro:) (%^PAL:) [%^CC2C: | %^CC2CAllegro: | %^CCC2CAllegro: |%^YXX2YX: |%^YXX2VX:] ;
-       Vow: (%^1VOW: | %{ˈ1%}: |0:) [ (ʹ: |%{ʹØ%}:)  (Cns:) |(ʹ: |%{ʹØ%}:) [h: |j:] (ʹ: |%{ʹØ%}:) | [u|i] (ʹ: |%{ʹØ%}:) ] š: (ˈ:) _ Vow: Cns:* PenNeutrVowLengthHeightDiphPalAllegroPAL (%^Pen: %^Allegro:) (%^Pen: %^PAL:) [%^Pen: %^CC2C: | %^Pen: %^CC2CAllegro: | %^Pen: %^CCC2CAllegro: |%^Pen: %^YXX2YX: |%^Pen: %^YXX2VX:] ;
+       Vow: (%^1VOW: | %{ˈ1%}: |0:) [ (ʹ: |%{ʹØ%}:)  (Cns:) |(ʹ: |%{ʹØ%}:) [h: |j:] (ʹ: |%{ʹØ%}:) | [u|i] (ʹ: |%{ʹØ%}:) ] š: (ˈ:) _ NeutrVowLengthHeightDiphPalAllegroPAL [%^CC2C: | %^CC2CAllegro: | %^CCC2CAllegro: |%^YXX2YX: |%^YXX2VX:] ;
+       Vow: (%^1VOW: | %{ˈ1%}: |0:) [ (ʹ: |%{ʹØ%}:)  (Cns:) |(ʹ: |%{ʹØ%}:) [h: |j:] (ʹ: |%{ʹØ%}:) | [u|i] (ʹ: |%{ʹØ%}:) ] š: (ˈ:) _ Vow: Cns:* PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: [ %^CC2C: |  %^CC2CAllegro: | %^CCC2CAllegro: | %^YXX2YX: | %^YXX2VX:] ;
        Vow: (%^1VOW: | %{ˈ1%}: |0:)  (ʹ: |%{ʹØ%}:)  š:  _ NeutrVowLengthHeightDiphPalAllegroPAL %^KK2GAllegro: ;
 !! ruõšsted+V+Inf: ****
 !€ ruõššâst ^Pen:0 ^CC2CAllegro ^RmVow:0  > e d
@@ -2984,7 +2995,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 "Even syllabic verbs I, Voicing č:j"
 !! **@RULENAME@** - ss:zz, +Imp+Sg2, +Ind+Prs+ConNeg, double consonants at coda become voiced in gradation
  č:j <=> Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:) č: _    (i:) NeutrVowLengthHeightDiphPalAllegroPAL (%^I2J:) %^KK2GG: ;
-         Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:)    _ č: (i:) NeutrVowLengthHeightDiphPalAllegroPAL (%^I2J:) [ %^KK2GG: | [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |(%^Allegro:) (%^PAL:) %^KK2GAllegro:] ] ;
+         Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:)    _ č: (i:) NeutrVowLengthHeightDiphPalAllegroPAL (%^I2J:) [ %^KK2GG: | [%^CC2C: | %^CC2CAllegro: | %^KK2GAllegro:] ] ;
                                              _ %^VC: ;
 
        Vow: (%^1VOW:)  _ č: (%^VV2V: ) %^KK2GAllegro: ;
@@ -3038,7 +3049,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 
 "Even syllabic verbs I, second consonant loss t:0"
 !! **@RULENAME@** - used in
- t:0 <=> Vow: (%^1VOW:)  (i|u)   (ʹ: |%{ʹØ%}:) ((Cns: )[b|p|v|f|n|s|c|r|l|š|č|j|k]) t: _ (i:) NeutrVowLengthHeightDiphPalAllegroPAL  (%^I2J:) [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |%^YXX2YX:] ;
+ t:0 <=> Vow: (%^1VOW:)  (i|u)   (ʹ: |%{ʹØ%}:) ((Cns: ) [b|p|v|f|n|s|c|r|l|š|č|j|k]) t: _ (i:) NeutrVowLengthHeightDiphPalAllegroPAL  (%^I2J:) [ %^CC2C: | %^CC2CAllegro: |%^YXX2YX:] ;
 !! autt+N+Pl+Nom **car/auto**
 !€ a^1VOWutt^V2VV^YXX2YX
 !!€ a^1VOWutt^V2VV^YXX2YX
@@ -3053,7 +3064,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 !!€ mättʹtõõđ0j000>id
          Vow: (%^1VOW:) (ʹ: |%{ʹØ%}:) h: (ʹ: |%{ʹØ%}:)  t: _ NeutrVowLengthHeightDiphPalAllegroPAL  [%^YXX2VX: | %^YXX2IX: ] ;
 
- t: _ Vow: (%^1VOW:) Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL [%^Pen: %^YXX2YX: |%^Pen: %^YXX2VX: | %^Pen: %^CC2C:0 | %^Pen: %^CC2CAllegro:0 ] ;
+ t: _ Vow: (%^1VOW:) Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: [ %^YXX2YX: | %^YXX2VX: | %^CC2C:0 |  %^CC2CAllegro:0 ] ;
 !€ ko^1VOWnttâr ^Pen:0 ^V2VV ^Pen:0 ^YXX2YX
 !!€ ko^1VOWnttâr^Pen^V2VV^Pen^YXX2YX
 !!€ koont0âr0000
@@ -3075,8 +3086,8 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 "Consonant loss s:0"
 !! **@RULENAME@** - used in
  s:0 <=>
-       Vow: (%^1VOW: | %{ˈ1%}: |0:) [ (ʹ: |%{ʹØ%}:)  Cns: |(ʹ: |%{ʹØ%}:) [h: |j:] (ʹ: |%{ʹØ%}:) | [u|i] (ʹ: |%{ʹØ%}:) ] s: (ˈ:) _ NeutrVowLengthHeightDiphPalAllegroPAL (%^Allegro:) (%^PAL:) [%^CC2C: | %^CC2CAllegro: | %^CCC2CAllegro: |%^YXX2YX: |%^YXX2VX:] ;
-       Vow: (%^1VOW: | %{ˈ1%}: |0:) [ (ʹ: |%{ʹØ%}:)  (Cns:) |(ʹ: |%{ʹØ%}:) [h: |j:] (ʹ: |%{ʹØ%}:) | [u|i] (ʹ: |%{ʹØ%}:) ] s: (ˈ:) _ Vow: (0:) Cns:* PenNeutrVowLengthHeightDiphPalAllegroPAL (%^Pen: %^Allegro:) (%^Pen: %^PAL:) [%^Pen: %^CC2C: |%^Pen: %^CC2CAllegro: | %^Pen: %^CCC2CAllegro: |%^Pen: %^YXX2YX: |%^Pen: %^YXX2VX: |%^Pen: %^KK2GAllegro: ] ;
+       Vow: (%^1VOW: | %{ˈ1%}: |0:) [ (ʹ: |%{ʹØ%}:)  Cns: |(ʹ: |%{ʹØ%}:) [h: |j:] (ʹ: |%{ʹØ%}:) | [u|i] (ʹ: |%{ʹØ%}:) ] s: (ˈ:) _ NeutrVowLengthHeightDiphPalAllegroPAL [%^CC2C: | %^CC2CAllegro: | %^CCC2CAllegro: |%^YXX2YX: |%^YXX2VX:] ;
+       Vow: (%^1VOW: | %{ˈ1%}: |0:) [ (ʹ: |%{ʹØ%}:)  (Cns:) |(ʹ: |%{ʹØ%}:) [h: |j:] (ʹ: |%{ʹØ%}:) | [u|i] (ʹ: |%{ʹØ%}:) ] s: (ˈ:) _ Vow: (0:) Cns:* PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: [ %^CC2C: | %^CC2CAllegro: | %^CCC2CAllegro: | %^YXX2YX: | %^YXX2VX: | %^KK2GAllegro: ] ;
        Vow: (%^1VOW: | %{ˈ1%}: |0:)  (ʹ: |%{ʹØ%}:)  s:  _ NeutrVowLengthHeightDiphPalAllegroPAL %^KK2GAllegro: ;
 
 !€ sä^1VOWhss^V2VV^YXX2VX>am
@@ -3095,7 +3106,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 !!€ u{ʹØ}h{ʹØ}ss^YXX2VX
 !!€ u0u0s00
 
-       Vow: (%^1VOW:) (%{ˈ1%}: |ʹ) Cns _ [Vow: s Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL] [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: %^RmVow: | %^RmVow: ] ;
+       Vow: (%^1VOW:) (%{ˈ1%}: |ʹ) Cns _ [Vow: s Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL] [ %^Pen: %^CC2CAllegro: %^RmVow: | %^RmVow: ] ;
 
 !! ǩeäsʼsted+V+Inf:
 !€ ǩeässa0st ^Pen:0 ^CC2CAllegro ^RmVow:0 ^PALK > e d
@@ -3109,7 +3120,8 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 "Consonant loss ŋ:0"
 !! **@RULENAME@** - used in
  ŋ:0 <=>
- Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (r|l) ŋ: (ˈ:0) _   [(i:) NeutrVowLengthHeightDiphPalAllegroPAL |Vow: Cns:*  PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: ] [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro: |(%^Allegro:) (%^PAL:) %^CCC2C: |%^YXX2YX:] ;
+ Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (r|l) ŋ: (ˈ:0) _   (i:) NeutrVowLengthHeightDiphPalAllegroPAL  [ %^CC2C: | %^CC2CAllegro: | %^CCC2C: |%^YXX2YX:] ;
+ Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) (r|l) ŋ: (ˈ:0) _   Vow: Cns:*  PenNeutrVowLengthHeightDiphPalAllegroPAL %^Pen: [ %^CC2C: | %^CC2CAllegro: | %^CCC2C: |%^YXX2YX:] ;
 ! Vow: (%^1VOW: |%{ˈ1%}: |0:) (ʹ: |%{ʹØ%}:) ([Cns - ŋ]) ŋ: (ˈ:0) _  Vow: Cns:*  PenNeutrVowLengthHeightDiphPalAllegroPAL [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX:] ;
 
 
@@ -3121,7 +3133,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 !€ ru^1VOW{ʹØ}h{ʹØ}ss ^VV2V:0 ^PAL^YXX2VX>stes
 !!€ ru^1VOW{ʹØ}h{ʹØ}ss^VV2V^PAL^YXX2VX>stes
 !!€ ru0ʹ00s0000>stes
-   h _ Vow: Cns:+ PenNeutrVowLengthHeightDiphTint %^Pen:0 %^CC2CAllegro: ;
+   h _ Vow: Cns:+ PenNeutrVowLengthHeightDiphTint ( %^Pen:0 %^Allegro: ) %^Pen:0 %^CC2CAllegro: ;
 !! påʹhlded+V+Inf: ****
 !€ pååʹhheld ^Pen:0  ^VV2V:0  ^Pen:0 ^CC2CAllegro ^RmVow:0 >ed
 !!€ pååʹhheld^Pen^VV2V^Pen^CC2CAllegro^RmVow>ed
@@ -3186,7 +3198,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 
 "Even syllabic verbs I, second consonant loss k:0"
 !! **@RULENAME@** - used in
- k:0 <=>   k:  _ (i:) NeutrVowLengthHeightDiphPalAllegroPAL  [ [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro:] | %^YXX2YX: | %^YXX2VX: ] ;
+ k:0 <=>   k:  _ (i:) NeutrVowLengthHeightDiphPalAllegroPAL  [ %^CC2C: | %^CC2CAllegro: | %^YXX2YX: | %^YXX2VX: ] ;
 !! loǥškueʹtted **begin to read**
 !€ lookk ^VV2V:0 ^KK2GAllegro»škueʹtted
 !!€ loo{ʹØ}kk^VV2V^KK2GAllegro»škueʹtted
@@ -3199,7 +3211,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 !€ pååss ^VV2V:0 ^KK2GAllegro»{ʼØ}škuä{ʹØ}tt
 !!€ pååss^VV2V^KK2GAllegro»{ʼØ}škuä{ʹØ}tt
 !!€ på0z000»0škuä0tt
-           k: (ˈ:)  _ Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL  %^Pen: [[(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro:] | %^YXX2YX: | %^KKK2ZERO: | %^KK2ZERO: ] ;
+           k: (ˈ:)  _ Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL  %^Pen: [ %^CC2C: | %^CC2CAllegro: | %^YXX2YX: | %^KKK2ZERO: | %^KK2ZERO: ] ;
 !! taalkâs+N+Sg+Nom
 !€ ta^1VOWlkkâs ^Pen:0 ^V2VV ^Pen:0 ^YXX2YX
 !!€ ta^1VOWlkkâs^Pen^V2VV^Pen^YXX2YX
@@ -3218,7 +3230,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 !! **@RULENAME@** - used in
  ǩ:0 <=>
 
-    ǩ:  _ Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL  [(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2C: |(%^Pen: %^Allegro:) (%^Pen: %^PAL:) %^Pen: %^CC2CAllegro: |%^Pen: %^YXX2YX:] ;
+    ǩ:  _ Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL  %^Pen: [ %^CC2C: | %^CC2CAllegro: | %^YXX2YX:] ;
 !! eʹǩrded+V+Inf
 !€ eeʹǩǩerd ^Pen:0  ^VV2V:0  ^Pen:0 ^CC2CAllegro ^RmVow:0  > e d
 !!€ eeʹǩǩerd^Pen^VV2V^Pen^CC2CAllegro^RmVow>ed
@@ -3227,9 +3239,9 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 "Even syllabic verbs I, second consonant loss ǥ:0"
 !! **@RULENAME@** - used in
  ǥ:0 <=>
-  Vow: (%^1VOW:)  (ʹ: |%{ʹØ%}:)  [i|u] (ʹ: |%{ʹØ%}:)  ǥ:  _ (i:) NeutrVowLengthHeightDiphPalAllegroPAL  [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro:] ;
+  Vow: (%^1VOW:)  (ʹ: |%{ʹØ%}:)  [i|u] (ʹ: |%{ʹØ%}:)  ǥ:  _ (i:) NeutrVowLengthHeightDiphPalAllegroPAL  [ %^CC2C: | %^CC2CAllegro:] ;
 
-    ǥ:  _ Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL  %^Pen: [(%^Allegro:) (%^PAL:) %^CC2C: |(%^Allegro:) (%^PAL:) %^CC2CAllegro:] ;
+    ǥ:  _ Vow: Cns:+ PenNeutrVowLengthHeightDiphPalAllegroPAL  %^Pen: [ %^CC2C: | %^CC2CAllegro:] ;
 !! påǥsted+V+Inf
 !€ pååǥǥast ^Pen:0  ^VV2V:0  ^Pen:0 ^CC2CAllegro ^RmVow:0  > e d
 !!€ pååǥǥast^Pen^VV2V^Pen^CC2CAllegro^RmVow>ed
@@ -3238,7 +3250,7 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 
 "Even syllabic verbs I, lgg>lǥ"
 !! **@RULENAME@**
- g:ǥ  <=> Vow: (%^1VOW:) [i (%{ʹØ%}:0) | u (%{ʹØ%}:0)| (ʹ:0|%{ʹØ%}:0) [l|r|d:] ]  _ g: (i:) NeutrVowLengthHeight [(%^Allegro:) %^CC2C: |(%^Allegro:) %^CC2CAllegro: | %^YXX2YX: ] \[%^PALK:]* RBound ;
+ g:ǥ  <=> Vow: (%^1VOW:) [i (%{ʹØ%}:0) | u (%{ʹØ%}:0)| (ʹ:0|%{ʹØ%}:0) [l|r|d:] ]  _ g: (i:) NeutrVowLengthHeight [ %^CC2C: | %^CC2CAllegro: | %^YXX2YX: ] \[%^PALK:]* RBound ;
 !! vueʹlǧǧed+V+Ind+Prs+Sg2
 !€ vuâ{ʹØ}lgg^YXX2YX>ak
 !!€ vuâ{ʹØ}lgg^YXX2YX>ak
@@ -3415,7 +3427,14 @@ e:  _ (%{ʹØ%}: h: |%{ʹØ%}: v: |i|u) [:ʹ|%{ʹØ%}:ʹ]  [Cns:+ (%{XC%}:)|Cns:
 !NO2019-03-01          where Cx in (b c č ʒ ǯ d đ g ǧ ǥ j k ǩ l m n ŋ p r s š t v) matched ; 
 
 ! SurfaceDiphthong _ (ʹ: |%{ʹØ%}:) [b (ˈ:) b: | c: (ˈ:) c: | č: (ˈ:) č: | ʒ: (ˈ:) ʒ: | ǯ: (ˈ:) ǯ: | d (ˈ:) d: | đ (ˈ:) đ: | g: (ˈ:) g: | ǧ: (ˈ:) ǧ: | ǥ: (ˈ:) ǥ: | j (ˈ:) j: | k: (ˈ:) k: | ǩ: (ˈ:) ǩ: | l (ˈ:) l: | m (ˈ:) m: | n (ˈ:) n: | ŋ (ˈ:) ŋ: | p: (ˈ:) p: | r (ˈ:) r: | s: (ˈ:) s: | š: (ˈ:) š: | t: (ˈ:) t: | v (ˈ:) v:] 
- SurfaceDiphthong _ (i) (ʹ: |%{ʹØ%}:) [Cns:+ Vow: (0:) Cns:+ %^Pen:| Cns: ˈ: Cns: ] NeutrVowLengthHeightDiphPalAllegroPAL [%^Allegro: |%^CC2CAllegro: |%^CCC2CAllegro: |%^YXX2YX: |%^YXX2VX: |%^KK2GAllegro:] ; 
+!!2026-11-28 for ultimate:
+SurfaceDiphthong _ (i) (ʹ: |%{ʹØ%}:) [Cns: ˈ: Cns: ] NeutrVowLength NeutrVowHeight NeutrDiphPALTint  %^Allegro: ;
+!!2026-11-28 for penultimate: This calls for a restructuring where the Allegro trigger is separate
+SurfaceDiphthong _ (i) (ʹ: |%{ʹØ%}:) [Cns:+ Vow: (0:) Cns:+ ] PenNeutrVowLength PenNeutrVowHeight PenNeutrDiphPALTint  %^Pen: %^Allegro: ;
+!mine SurfaceDiphthong _ (i) (ʹ: |%{ʹØ%}:) [Cns:+ Vow: (0:) Cns:+ %^Pen:| Cns: ˈ: Cns: ] NeutrVowLength NeutrVowHeight NeutrDiphPALTint [ (%^Allegro:) (%^PALNo: | %^PAL:) [%^Allegro: |%^CC2CAllegro: |%^CCC2CAllegro: |%^YXX2VX: |%^KK2GAllegro:] | %^Allegro: (%^PALNo: | %^PAL:) %^YXX2YX: ] ;
+! SurfaceDiphthong _ (i) (ʹ: |%{ʹØ%}:) [Cns:+ Vow: (0:) Cns:+ %^Pen:| Cns: ˈ: Cns: ] NeutrVowLengthHeightDiphPalAllegroPAL [%^Allegro: |%^CC2CAllegro: |%^CCC2CAllegro: |%^YXX2YX: |%^YXX2VX: |%^KK2GAllegro:] ;
+!2026-11-28 %^YXX2YX: triggers ˈ only together with %^Allegro: (SG-LOC-PX_ALLEGRO);
+!           %^Pen: %^YXX2YX: alone does not: ǩeâlggal^Pen^YXX2YX → ǩeâlǥal (no ˈ)
 ! SurfaceDiphthong _ (i) (ʹ: |%{ʹØ%}:) Cns:+ Vow: (0:) Cns:+ %^Pen: [%^Allegro: |%^CC2CAllegro: |%^CCC2CAllegro: |%^YXX2YX: |%^YXX2VX: |%^KK2GAllegro:] ; 
 !Cns:+ (PenUltCns) (Vow: (0:) Cns:+ (PenUltCns) %^Pen:) %^VV2V:
 !ǩeäsʼsted+V:ǩeässast TV_TEYPSTED
