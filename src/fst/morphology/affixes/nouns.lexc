@@ -2025,6 +2025,9 @@ LEXICON NMN_SHLAAJJ
 !!!
 !LEXICON N_1Â_VWCC_plc
 !+Sem/Plc: N_1Â_VWCC ;
+LEXICON N_1Â_VWCC_errorth
++Err/Orth: N_1Â_VWCC ;
+
 
 LEXICON N_1Â_VWCC !!= * @CODE@ muõrr:muõ{ʹØ}rr
 NMN_1Â_VWCC ;
@@ -3372,13 +3375,13 @@ LEXICON N_CHUAECC_PL
 !! grade: neutral (short_vowel, long_cluster), vowel: neutral (low), stem_vowel: a
 :%>a ESS/PAR ;  	      			!!= * @CODE@ (6) Ess: čuäccan
 
-LEXICON N_1A_VWCCC
+LEXICON N_1A_VWCCC !!= * @CODE@ neävv:neävˈv
 NMN_1A_VWCCC ;
-LEXICON N_NEAVVV !!= * @CODE@ neävv:neävˈv
+!LEXICON N_NEAVVV
 !!! inflection_type="?"
 !! N_1A_VWCCC
 !: NMN_NEAVVV ;
- NMN_1A_VWCCC ;
+! NMN_1A_VWCCC ;
 !LEXICON NMN_NEAVVV
 ! NMN_1A_VWCCC ;
 LEXICON NMN_1A_VWCCC
@@ -3425,7 +3428,7 @@ LEXICON NMN_1A_VWCCC
 !! Sg_Loc_Px..
 
 
-LEXICON N_NEAVVV_PL
+LEXICON N_1A_VWCCC_PL
 +Cmp/SgNom: R ;                   !!= * @CODE@  neävˈv
 :^CCC2CC PL-NOM ;       !!= * @CODE@  neävv
 :^CCC2CC%>a PL-OBL ;                   !!= * @CODE@ neävvai
@@ -4687,6 +4690,8 @@ LEXICON NMN_SUEQJJ
 :^PALE^Allegro^PAL^YXX2YX E-STEM-PX-ALLEGRO ; !!= * @CODE@ (11) sueʹj-
 :^PALE^PAL^CC2CCC  E-STEM-PX-STRENGTHEN-WITH-PAL ; !!= * @CODE@ (12) sueʹjˈj Ess+Px..
 
+LEXICON N_1E_UY/EQYKK_errorth
++Err/Orth: N_1E_UY/EQYKK ;
 LEXICON N_1E_UY/EQYKK
 !LEXICON N_JUEQLGHGH !!= * @CODE@ jueʹlǧǧ:juâlgg
 !!! inflection_type="?"
@@ -7274,9 +7279,73 @@ LEXICON N_1E_EAQKKK_PL
 :^VOWRaise^PALE^PAL^CCC2CC^PALK E-STEM_PL-OBL ;  !!= * @CODE@ (5) jieʹǧǧin
 :^PAL^PALK%>e ESS/PAR ;      !!= * @CODE@ (6) jeäʹǧˈǧen, (7) jeäʹǧˈǧed
 
-LEXICON N_JEAQNNN !!= * @CODE@ jeäʹnn:jeä{ʹØ}nˈn, vuäʹbb:vuä{ʹØ}bˈb
+LEXICON N_1E_BVWQCCC !!  vuäʹbb:vuä{ʹØ}bˈb
+ N_1E_BVWQCCC ;
+!!!!!
+: NMN_1E_BVWQCCC ;
+LEXICON NMN_1E_BVWQCCC
+! gradation: yes
+!! ## 1. WORDS WITH SINGLE-SYLLABLE NOMINATIVE SINGULARS (2009: 180, 197-199)
+!! ## 1.3 Sg.Loc in -est (vowel shift)
+!!  Raised: ELSE
+!!  Lowered: Sg.Ill
+!!  e-stems (Sg.Loc, Ess, Par).
+!! ## 1.3.2 Sg.Ill vowel -a
+!! ## 1.3.2.1 Has Palatalization
+!!  Palatalized: ELSE
+!!  Not Palatalized: Sg.Ill
+!! ## 1.3.2.1.1 Lacks Specifically Pedagogical Gradation
+!! ## 1.3.2.1.1.1 Has Orthographic Gradation
+!! ## 1.3.2.1.1.1[] (Diphthong + Consonant Geminate variation)
+!!  Strong grade: Sg.Nom, Ess, Par
+!!  Extra strong grade: Sg.Ill
+!!  Weak grade: Pl.Nom, Sg.Loc, Sg.Com
+!! ## FORMS
+!! * Yaml: **N-jeaggj**
+!! * There are several stem types 
+ E-STEM_SG-ILL ;	     !!= * @CODE@ (3) vuäbˈba
+:^PAL E-STEM_SG-NOM ;       !!= * @CODE@ (1) vuäʹbˈb
+:^VOWRaise^PALẸ^PAL^CCC2CC E-STEM_SG-ABE/ACC/GEN ;	 !!= * @CODE@ (2) vuẹʹbb
+:^CCC2CC A_DER/LAZH ;
+:^VOWRaise^PALẸ^PAL^CCC2CC PL-NOM ;	 !!= * @CODE@ (2) vuẹʹbb
+:^VOWRaise^PALẸ^PAL^CCC2CC%>e SG-LOC ;  !!= * @CODE@ (4) vuẹʹbbest
+:^VOWRaise^PALE^PAL^CCC2CC SG-COM_IN ;  !!= * @CODE@ (5) vueʹbbin
+:^VOWRaise^PALE^PAL^CCC2CC E-STEM_PL-OBL ;  !!= * @CODE@ (5) vueʹbbin
+:^PAL%>e ESS/PAR ; 	 !!= * @CODE@ (6) jeäʹnˈnen, (7) vuäʹbˈbed
+
+:^CCC2CC E-STEM_N_KUYLAZH ; 	      			 !!= * @CODE@ (9) vuäbbaž
+ E-STEM-PX-RETAIN-WITHOUT-PAL ;				 !!= * @CODE@ (10) vuäbˈb-
+:^VOWRaise^PALẸ^Allegro^PAL^CCC2CAllegro E-STEM-PX-ALLEGRO ; !!= * @CODE@ (11) vuẹˈʹb-
+:^PAL E-STEM-PX-STRENGTHEN-WITH-PAL ;			   !!= * @CODE@ (12) vuäʹbˈb
++Use/NGminip+Use/NG:^VOWRaise^PALẸ^Allegro^PAL^CCC2CC E-STEM-PX-ALLEGRO ;  !!= * @CODE@ (2)
+
+! Test data:
+!!€gt-norm: vuäʹbb #
+!! vuäʹbˈb: 	   vuäʹbb+N+Sg+Nom
+!! vuẹʹbb: 	   vuäʹbb+N+Sg+Gen
+!! vuẹʹbb: 	   vuäʹbb+N+Sg+Acc
+!! vuäbˈba: 	   vuäʹbb+N+Sg+Ill
+!! vuẹʹbbest: 	   vuäʹbb+N+Sg+Loc
+!! vuẹˈʹbstan: 	   vuäʹbb+N+Sg+Loc+PxSg1
+!! vuẹʹbbstan: 	   vuäʹbb+N+Sg+Loc+PxSg1
+!! vueʹbbin: 	   vuäʹbb+N+Sg+Com
+!! vuäʹbˈben: 	   vuäʹbb+N+Ess
+!! vuäʹbˈbed: 	   vuäʹbb+N+Par
+!! vuẹʹbbtaa: 	   vuäʹbb+N+Sg+Abe
+!! vuẹʹbb: 	   vuäʹbb+N+Pl+Nom
+!! vueʹbbi: 	   vuäʹbb+N+Pl+Gen
+!! vueʹbbid: 	   vuäʹbb+N+Pl+Acc
+!! vueʹbbid: 	   vuäʹbb+N+Pl+Ill
+!! vueʹbbin: 	   vuäʹbb+N+Pl+Loc
+!! vueʹbbivuiʹm:   vuäʹbb+N+Pl+Com
+!! vueʹbbitaa: 	   vuäʹbb+N+Pl+Abe
+!! vuäbbaž: 	   vuäʹbb+N+Der+Der/Dimin+N+Sg+Nom
+!! vuäbba: 	   vuäʹbb+N+Der+Der/Dimin+N+Sg+Gen
+
+!!!!!
+LEXICON N_JEAQNNN !!= * @CODE@ jeäʹnn:jeä{ʹØ}nˈn
 !!! inflection_type="?"
-! N_1E-VWQCCC
+! N_1E_VWQCCC
 ! vowel: diphthong
 : NMN_JEAQNNN ;
 LEXICON NMN_JEAQNNN
@@ -11651,6 +11720,9 @@ LEXICON NMN_PRSPRC-EEI !!= * @CODE@ tuõđšteei:tuõđštee
 
 !! Class 5 according to Feist 152
 !! ## k-stems
+
+LEXICON N_5Y_VS_VVZZ_errorth
++Err/Orth: N_5Y_VS_VVZZ ;
 
 LEXICON N_5Y_VS_VVZZ !!aŋkerias:aŋkeria^1VOW{ʹØ}s
  NMN_5Y_VS_VVZZ ;
